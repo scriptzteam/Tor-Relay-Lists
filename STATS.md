@@ -4,6 +4,7 @@ Log of historical IP counts for all generated text lists recorded during every a
 
 | Timestamp (UTC) | Relays | Relays v4 | Relays v6 | Exits | Exits v4 | Exits v6 | Non-Exits | Non-Exits v4 | Non-Exits v6 | Off Relays | Off Relays v4 | Off Relays v6 | Off Exits | Off Exits v4 | Off Exits v6 | Off Non-Exits | Off Non-Exits v4 | Off Non-Exits v6 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 22:37:43 UTC | 9779 | 7274 | 2505 | 1752 | 1345 | 407 | 8135 | 6024 | 2111 | 868 | 709 | 159 | 148 | 122 | 26 | 722 | 588 | 134 |
 | 2026-12-20 19:03:21 UTC | 9786 | 7274 | 2512 | 1753 | 1345 | 408 | 8141 | 6024 | 2117 | 859 | 706 | 153 | 144 | 120 | 24 | 717 | 587 | 130 |
 | 2026-12-20 14:58:14 UTC | 9795 | 7276 | 2519 | 1752 | 1345 | 407 | 8151 | 6026 | 2125 | 857 | 707 | 150 | 149 | 123 | 26 | 710 | 585 | 125 |
 | 2026-12-20 08:53:06 UTC | 9787 | 7271 | 2516 | 1754 | 1346 | 408 | 8141 | 6020 | 2121 | 868 | 715 | 153 | 150 | 123 | 27 | 720 | 593 | 127 |
