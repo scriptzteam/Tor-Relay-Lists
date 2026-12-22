@@ -2,31 +2,31 @@
 
 Automatically generated and updated list of online and offline Tor network relay, exit, and non-exit node IP addresses parsed directly from the official [Tor Onionoo API](https://onionoo.torproject.org/).
 
-- **Last Updated:** 2026-12-21 18:02:04 UTC
-- **Raw Archive Size:** 22M (`23001700` bytes)
+- **Last Updated:** 2026-12-22 00:54:00 UTC
+- **Raw Archive Size:** 23M (`23148767` bytes)
 
 ## 📊 Node Statistics
 
 | Filename | Description | IP Protocol | Status | Unique IP Count |
 | :--- | :--- | :--- | :--- | :--- |
-| `relays.txt` | All online Tor relays | IPv4 & IPv6 | Online | `9773` |
-| `relays_v4.txt` | Online relays (IPv4 only) | IPv4 | Online | `7268` |
-| `relays_v6.txt` | Online relays (IPv6 only) | IPv6 | Online | `2505` |
-| `exits.txt` | All online Tor exit nodes | IPv4 & IPv6 | Online | `1756` |
-| `exits_v4.txt` | Online exit nodes (IPv4 only) | IPv4 | Online | `1348` |
-| `exits_v6.txt` | Online exit nodes (IPv6 only) | IPv6 | Online | `408` |
-| `non_exits.txt` | All online Tor non-exit relays | IPv4 & IPv6 | Online | `8125` |
-| `non_exits_v4.txt` | Online non-exit relays (IPv4 only) | IPv4 | Online | `6015` |
-| `non_exits_v6.txt` | Online non-exit relays (IPv6 only) | IPv6 | Online | `2110` |
-| `offline_relays.txt` | All offline Tor relays | IPv4 & IPv6 | Offline | `869` |
-| `offline_relays_v4.txt` | Offline relays (IPv4 only) | IPv4 | Offline | `709` |
-| `offline_relays_v6.txt` | Offline relays (IPv6 only) | IPv6 | Offline | `160` |
-| `offline_exits.txt` | All offline Tor exit nodes | IPv4 & IPv6 | Offline | `147` |
+| `relays.txt` | All online Tor relays | IPv4 & IPv6 | Online | `9790` |
+| `relays_v4.txt` | Online relays (IPv4 only) | IPv4 | Online | `7276` |
+| `relays_v6.txt` | Online relays (IPv6 only) | IPv6 | Online | `2514` |
+| `exits.txt` | All online Tor exit nodes | IPv4 & IPv6 | Online | `1761` |
+| `exits_v4.txt` | Online exit nodes (IPv4 only) | IPv4 | Online | `1351` |
+| `exits_v6.txt` | Online exit nodes (IPv6 only) | IPv6 | Online | `410` |
+| `non_exits.txt` | All online Tor non-exit relays | IPv4 & IPv6 | Online | `8138` |
+| `non_exits_v4.txt` | Online non-exit relays (IPv4 only) | IPv4 | Online | `6020` |
+| `non_exits_v6.txt` | Online non-exit relays (IPv6 only) | IPv6 | Online | `2118` |
+| `offline_relays.txt` | All offline Tor relays | IPv4 & IPv6 | Offline | `859` |
+| `offline_relays_v4.txt` | Offline relays (IPv4 only) | IPv4 | Offline | `703` |
+| `offline_relays_v6.txt` | Offline relays (IPv6 only) | IPv6 | Offline | `156` |
+| `offline_exits.txt` | All offline Tor exit nodes | IPv4 & IPv6 | Offline | `149` |
 | `offline_exits_v4.txt` | Offline exit nodes (IPv4 only) | IPv4 | Offline | `121` |
-| `offline_exits_v6.txt` | Offline exit nodes (IPv6 only) | IPv6 | Offline | `26` |
-| `offline_non_exits.txt` | All offline Tor non-exit relays | IPv4 & IPv6 | Offline | `725` |
-| `offline_non_exits_v4.txt` | Offline non-exit relays (IPv4 only) | IPv4 | Offline | `590` |
-| `offline_non_exits_v6.txt` | Offline non-exit relays (IPv6 only) | IPv6 | Offline | `135` |
+| `offline_exits_v6.txt` | Offline exit nodes (IPv6 only) | IPv6 | Offline | `28` |
+| `offline_non_exits.txt` | All offline Tor non-exit relays | IPv4 & IPv6 | Offline | `714` |
+| `offline_non_exits_v4.txt` | Offline non-exit relays (IPv4 only) | IPv4 | Offline | `585` |
+| `offline_non_exits_v6.txt` | Offline non-exit relays (IPv6 only) | IPv6 | Offline | `129` |
 | `onionoo_details.json.gz` | Full compressed raw Onionoo payload | JSON / Gzip (Level 9) | N/A | N/A |
 
 ## 🛠️ Usage Example
